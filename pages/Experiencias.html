@@ -9,28 +9,28 @@
 </head>
 
 <body>
-    <header class="site-header">
-        <nav class="navbar navbar-expand-lg" aria-label="Navegación principal">
-            <a class="navbar-brand d-flex align-items-center gap-2" href="../index.html">
-                <img class="logo" src="../assets/logos/Logotipo de hotel costero Malenia.png" alt="">
+    <header>
+        <nav class="navbar navbar-expand-lg site-navbar" aria-label="Navegación principal">
+            <a class="navbar-brand d-flex align-items-center gap-2 site-brand" href="../index.html">
+                <img class="site-logo" src="../assets/logos/Logotipo de hotel costero Malenia.png" alt="">
                 <span>Hotel Malenia</span>
             </a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar" aria-controls="mainNavbar" aria-expanded="false" aria-label="Abrir menú">
-                <span class="navbar-toggler-icon"></span>
+            <button class="navbar-toggler site-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar" aria-controls="mainNavbar" aria-expanded="false" aria-label="Abrir menú">
+                <span class="navbar-toggler-icon site-toggler-icon"></span>
             </button>
-            <div class="collapse navbar-collapse" id="mainNavbar">
-                <ul class="navbar-nav ms-auto">
-                    <li class="nav-item"><a class="nav-link" href="../index.html">Inicio</a></li>
-                    <li class="nav-item"><a class="nav-link" href="Habitaciones.html">Habitaciones</a></li>
-                    <li class="nav-item"><a class="nav-link active" aria-current="page" href="Experiencias.html">Experiencias</a></li>
-                    <li class="nav-item"><a class="nav-link" href="Servicios.html">Servicios</a></li>
-                    <li class="nav-item"><a class="nav-link" href="Contactos.html">Contacto</a></li>
+            <div class="collapse navbar-collapse site-nav-collapse" id="mainNavbar">
+                <ul class="navbar-nav ms-auto site-nav-list">
+                    <li class="nav-item"><a class="nav-link site-nav-link" href="../index.html">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link site-nav-link" href="Habitaciones.html">Habitaciones</a></li>
+                    <li class="nav-item"><a class="nav-link active site-nav-link" aria-current="page" href="Experiencias.html">Experiencias</a></li>
+                    <li class="nav-item"><a class="nav-link site-nav-link" href="Servicios.html">Servicios</a></li>
+                    <li class="nav-item"><a class="nav-link site-nav-link" href="Contactos.html">Contacto</a></li>
                 </ul>
             </div>
         </nav>
     </header>
-    <main>
-    <section>
+    <main class="container page-content">
+    <section class="section-panel">
       <h2>Experiencias para disfrutar Pinamar</h2>
       <p>
         Durante tu estadía en Hotel Malenia podés conocer distintos paisajes y
@@ -42,11 +42,11 @@
            alt="Dunas y costa de Pinamar">
     </section>
 
-    <section>
+    <section class="section-panel">
       <h2>Qué podés hacer</h2>
 
       <div class="experiencias">
-        <article>
+        <article class="feature-card">
           <h3>Disfrutar la playa</h3>
           <p>
             Pinamar cuenta con amplias playas para descansar, caminar junto al
@@ -54,7 +54,7 @@
           </p>
         </article>
 
-        <article>
+        <article class="feature-card">
           <h3>Recorrer la ciudad</h3>
           <p>
             Conocé sus calles, comercios y espacios característicos durante
@@ -62,7 +62,7 @@
           </p>
         </article>
 
-        <article>
+        <article class="feature-card">
           <h3>Conocer las dunas</h3>
           <p>
             El paisaje de dunas forma parte del entorno natural de la costa
@@ -70,7 +70,7 @@
           </p>
         </article>
 
-        <article>
+        <article class="feature-card">
           <h3>Probar sabores locales</h3>
           <p>
             Descubrí restaurantes y propuestas gastronómicas para completar
@@ -79,12 +79,12 @@
         </article>
       </div>
     </section>
-    <section>
+    <section class="section-panel">
       <h2>Un plan para cada momento</h2>
       <p>Podés empezar el día con un paseo por la costa, recorrer la ciudad por la tarde y terminar con una cena tranquila. En Pinamar cada día se puede disfrutar a tu propio ritmo.</p>
     </section>
 
-    <section>
+    <section class="section-panel">
       <h2>Planificá tu estadía</h2>
       <p>
         Nuestro equipo puede ayudarte con información para organizar tu visita.
@@ -112,4 +112,3 @@
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
 </body>
 </html>
-
