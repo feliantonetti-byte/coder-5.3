@@ -9,28 +9,28 @@
 </head> 
 
 <body>
-    <header class="site-header">
-        <nav class="navbar navbar-expand-lg" aria-label="Navegación principal">
-            <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
-                <img class="logo" src="assets/logos/Logotipo de hotel costero Malenia.png" alt="">
+    <header>
+        <nav class="navbar navbar-expand-lg site-navbar" aria-label="Navegación principal">
+            <a class="navbar-brand d-flex align-items-center gap-2 site-brand" href="index.html">
+                <img class="site-logo" src="assets/logos/Logotipo de hotel costero Malenia.png" alt="">
                 <span>Hotel Malenia</span>
             </a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar" aria-controls="mainNavbar" aria-expanded="false" aria-label="Abrir menú">
-                <span class="navbar-toggler-icon"></span>
+            <button class="navbar-toggler site-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar" aria-controls="mainNavbar" aria-expanded="false" aria-label="Abrir menú">
+                <span class="navbar-toggler-icon site-toggler-icon"></span>
             </button>
-            <div class="collapse navbar-collapse" id="mainNavbar">
-                <ul class="navbar-nav ms-auto">
-                    <li class="nav-item"><a class="nav-link active" aria-current="page" href="index.html">Inicio</a></li>
-                    <li class="nav-item"><a class="nav-link" href="pages/Habitaciones.html">Habitaciones</a></li>
-                    <li class="nav-item"><a class="nav-link" href="pages/Experiencias.html">Experiencias</a></li>
-                    <li class="nav-item"><a class="nav-link" href="pages/Servicios.html">Servicios</a></li>
-                    <li class="nav-item"><a class="nav-link" href="pages/Contactos.html">Contacto</a></li>
+            <div class="collapse navbar-collapse site-nav-collapse" id="mainNavbar">
+                <ul class="navbar-nav ms-auto site-nav-list">
+                    <li class="nav-item"><a class="nav-link active site-nav-link" aria-current="page" href="index.html">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link site-nav-link" href="pages/Habitaciones.html">Habitaciones</a></li>
+                    <li class="nav-item"><a class="nav-link site-nav-link" href="pages/Experiencias.html">Experiencias</a></li>
+                    <li class="nav-item"><a class="nav-link site-nav-link" href="pages/Servicios.html">Servicios</a></li>
+                    <li class="nav-item"><a class="nav-link site-nav-link" href="pages/Contactos.html">Contacto</a></li>
                 </ul>
             </div>
         </nav>
     </header>
-    <main>
-        <section class="bienvenida">
+    <main class="container page-content">
+        <section class="bienvenida section-panel">
         <h2>Bienvenidos al Hotel Malenia</h2>
 
             <div class="bienvenida-texto">
@@ -57,16 +57,16 @@
             <img src="assets/img/Hotel Carmel Taíba _ HANAZAKI _ Archello.jpg"
                  alt="Vista exterior de Hotel Malenia en Pinamar">
         </section>
-<section class="galeria section-wrap" aria-labelledby="gallery-title">
+<section class="galeria section-panel" aria-labelledby="gallery-title">
   <h2 id="gallery-title">Postales de Hotel Malenia</h2>
-  <div id="maleniaGallery" class="carousel slide" data-bs-ride="carousel">
+  <div id="maleniaGallery" class="carousel slide gallery-carousel" data-bs-ride="carousel">
     <div class="carousel-indicators"><button type="button" data-bs-target="#maleniaGallery" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Vista del hotel"></button><button type="button" data-bs-target="#maleniaGallery" data-bs-slide-to="1" aria-label="Piscina"></button><button type="button" data-bs-target="#maleniaGallery" data-bs-slide-to="2" aria-label="Habitación"></button></div>
-    <div class="carousel-inner"><div class="carousel-item active"><img src="assets/img/Hotel Carmel Taíba _ HANAZAKI _ Archello.jpg" class="d-block w-100" alt="Vista exterior del hotel"><div class="carousel-caption"><h3>Un refugio junto al mar</h3></div></div><div class="carousel-item"><img src="assets/img/piscina-hotel.jpg" class="d-block w-100" alt="Piscina y solárium del hotel"><div class="carousel-caption"><h3>Tiempo para disfrutar</h3></div></div><div class="carousel-item"><img src="assets/img/Dormitorio de Hotel con Balcón y Vistas.png" class="d-block w-100" alt="Habitación del Hotel Malenia con balcón"><div class="carousel-caption"><h3>Descanso con estilo</h3></div></div></div>
+    <div class="carousel-inner"><div class="carousel-item active"><img src="assets/img/Hotel Carmel Taíba _ HANAZAKI _ Archello.jpg" class="d-block w-100 gallery-image" alt="Vista exterior del hotel"><div class="carousel-caption gallery-caption"><h3>Un refugio junto al mar</h3></div></div><div class="carousel-item"><img src="assets/img/piscina-hotel.jpg" class="d-block w-100 gallery-image" alt="Piscina y solárium del hotel"><div class="carousel-caption gallery-caption"><h3>Tiempo para disfrutar</h3></div></div><div class="carousel-item"><img src="assets/img/Dormitorio de Hotel con Balcón y Vistas.png" class="d-block w-100 gallery-image" alt="Habitación del Hotel Malenia con balcón"><div class="carousel-caption gallery-caption"><h3>Descanso con estilo</h3></div></div></div>
     <button class="carousel-control-prev" type="button" data-bs-target="#maleniaGallery" data-bs-slide="prev" aria-label="Imagen anterior"><span class="carousel-control-prev-icon" aria-hidden="true"></span></button><button class="carousel-control-next" type="button" data-bs-target="#maleniaGallery" data-bs-slide="next" aria-label="Imagen siguiente"><span class="carousel-control-next-icon" aria-hidden="true"></span></button>
   </div>
 </section>
 
-        <section>
+        <section class="section-panel">
             <h2>Un lugar pensado para disfrutar</h2>
 
             <p>
@@ -91,7 +91,7 @@
             <p>Después de un día de playa, podés volver al hotel y disfrutar de un ambiente tranquilo y una atención cercana.</p>
         </section>
 
-        <section>
+        <section class="section-panel">
             <h2>Servicios exclusivos</h2>
 
             <p>
@@ -102,7 +102,7 @@
 
             <div class="tarjetas-servicios">
 
-                <article>
+                <article class="feature-card">
                     <h3>Gastronomía</h3>
                     <p>
                         Nuestro restaurante ofrece una propuesta gastronómica
@@ -112,7 +112,7 @@
                     </p>
                 </article>
 
-                <article>
+                <article class="feature-card">
                     <h3>Spa y bienestar</h3>
                     <p>
                         Un espacio dedicado al descanso y la relajación,
@@ -121,7 +121,7 @@
                     </p>
                 </article>
 
-                <article>
+                <article class="feature-card">
                     <h3>Piscina y solárium</h3>
                     <p>
                         Contamos con una piscina rodeada de espacios de
@@ -130,7 +130,7 @@
                     </p>
                 </article>
 
-                <article>
+                <article class="feature-card">
                     <h3>Gimnasio</h3>
                     <p>
                         Nuestro gimnasio dispone de equipamiento para
@@ -142,7 +142,7 @@
             </div>
         </section>
 
-        <section>
+        <section class="section-panel">
             <h2>Una ubicación privilegiada</h2>
 
             <p>

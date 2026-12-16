@@ -9,28 +9,28 @@
 </head>
 
 <body>
-    <header class="site-header">
-        <nav class="navbar navbar-expand-lg" aria-label="Navegación principal">
-            <a class="navbar-brand d-flex align-items-center gap-2" href="../index.html">
-                <img class="logo" src="../assets/logos/Logotipo de hotel costero Malenia.png" alt="">
+    <header>
+        <nav class="navbar navbar-expand-lg site-navbar" aria-label="Navegación principal">
+            <a class="navbar-brand d-flex align-items-center gap-2 site-brand" href="../index.html">
+                <img class="site-logo" src="../assets/logos/Logotipo de hotel costero Malenia.png" alt="">
                 <span>Hotel Malenia</span>
             </a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar" aria-controls="mainNavbar" aria-expanded="false" aria-label="Abrir menú">
-                <span class="navbar-toggler-icon"></span>
+            <button class="navbar-toggler site-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar" aria-controls="mainNavbar" aria-expanded="false" aria-label="Abrir menú">
+                <span class="navbar-toggler-icon site-toggler-icon"></span>
             </button>
-            <div class="collapse navbar-collapse" id="mainNavbar">
-                <ul class="navbar-nav ms-auto">
-                    <li class="nav-item"><a class="nav-link" href="../index.html">Inicio</a></li>
-                    <li class="nav-item"><a class="nav-link" href="Habitaciones.html">Habitaciones</a></li>
-                    <li class="nav-item"><a class="nav-link" href="Experiencias.html">Experiencias</a></li>
-                    <li class="nav-item"><a class="nav-link active" aria-current="page" href="Servicios.html">Servicios</a></li>
-                    <li class="nav-item"><a class="nav-link" href="Contactos.html">Contacto</a></li>
+            <div class="collapse navbar-collapse site-nav-collapse" id="mainNavbar">
+                <ul class="navbar-nav ms-auto site-nav-list">
+                    <li class="nav-item"><a class="nav-link site-nav-link" href="../index.html">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link site-nav-link" href="Habitaciones.html">Habitaciones</a></li>
+                    <li class="nav-item"><a class="nav-link site-nav-link" href="Experiencias.html">Experiencias</a></li>
+                    <li class="nav-item"><a class="nav-link active site-nav-link" aria-current="page" href="Servicios.html">Servicios</a></li>
+                    <li class="nav-item"><a class="nav-link site-nav-link" href="Contactos.html">Contacto</a></li>
                 </ul>
             </div>
         </nav>
     </header>
-    <main>
-    <section>
+    <main class="container page-content">
+    <section class="section-panel">
       <h2>Servicios del Hotel Malenia</h2>
       <p>
         En Hotel Malenia queremos que disfrutes de una estadía cómoda y
@@ -42,11 +42,11 @@
            alt="Piscina del hotel rodeada de espacios de descanso">
     </section>
 
-    <section>
+    <section class="section-panel">
       <h2>Conocé nuestros servicios</h2>
 
       <div class="tarjetas-servicios">
-        <article>
+        <article class="feature-card">
           <h3>Gastronomía</h3>
           <p>
             Nuestro restaurante ofrece platos preparados con ingredientes
@@ -54,7 +54,7 @@
           </p>
         </article>
 
-        <article>
+        <article class="feature-card">
           <h3>Spa y bienestar</h3>
           <p>
             Un espacio para descansar y relajarse con tratamientos, masajes
@@ -62,7 +62,7 @@
           </p>
         </article>
 
-        <article>
+        <article class="feature-card">
           <h3>Piscina y solárium</h3>
           <p>
             Disfrutá de la piscina, las reposeras y los espacios al aire libre
@@ -70,7 +70,7 @@
           </p>
         </article>
 
-        <article>
+        <article class="feature-card">
           <h3>Gimnasio</h3>
           <p>
             Contamos con un espacio equipado para que puedas realizar actividad
@@ -79,12 +79,12 @@
         </article>
       </div>
     </section>
-    <section>
+    <section class="section-panel">
       <h2>Atención durante tu estadía</h2>
       <p>Si necesitás información sobre alguno de estos espacios o servicios, nuestro equipo puede ayudarte durante tu visita.</p>
     </section>
 
-    <section>
+    <section class="section-panel">
       <h2>¿Tenés alguna consulta?</h2>
       <p>
         Comunicate con nuestro equipo para conocer más sobre los servicios

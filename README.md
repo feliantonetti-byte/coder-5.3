@@ -1,6 +1,6 @@
 # Hotel Malenia
 
-Sitio web del Hotel Malenia en Pinamar, desarrollado con HTML, CSS y Bootstrap 5.
+Sitio web del Hotel Malenia en Pinamar, desarrollado con HTML, Bootstrap 5 y Sass.
 
 ## Sitio publicado
 
@@ -14,13 +14,10 @@ Sitio web del Hotel Malenia en Pinamar, desarrollado con HTML, CSS y Bootstrap 5
 - Servicios (`pages/Servicios.html`)
 - Contacto (`pages/Contactos.html`)
 
-## Tecnologías
+## Estilos
 
-- HTML5
-- Bootstrap 5
-- CSS personalizado en `style/style.css`
-
-Las páginas usan una navegación común con Bootstrap y estilos propios. El diseño se adapta a pantallas móviles y de escritorio.
+Los estilos personalizados están en `style/style.css`. La hoja usa variables CSS para centralizar la paleta, componentes con selectores propios y media queries para adaptar el diseño a pantallas pequeñas y grandes. Bootstrap aporta la navegación, el sistema de grilla y los componentes interactivos.
+## Publicación
 
 GitHub Pages está configurado para publicar la rama `main` desde la carpeta raíz (`/(root)`).
 

@@ -8,28 +8,28 @@
     <link rel="stylesheet" href="../style/style.css">
 </head>
 <body>
-    <header class="site-header">
-        <nav class="navbar navbar-expand-lg" aria-label="Navegación principal">
-            <a class="navbar-brand d-flex align-items-center gap-2" href="../index.html">
-                <img class="logo" src="../assets/logos/Logotipo de hotel costero Malenia.png" alt="">
+    <header>
+        <nav class="navbar navbar-expand-lg site-navbar" aria-label="Navegación principal">
+            <a class="navbar-brand d-flex align-items-center gap-2 site-brand" href="../index.html">
+                <img class="site-logo" src="../assets/logos/Logotipo de hotel costero Malenia.png" alt="">
                 <span>Hotel Malenia</span>
             </a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar" aria-controls="mainNavbar" aria-expanded="false" aria-label="Abrir menú">
-                <span class="navbar-toggler-icon"></span>
+            <button class="navbar-toggler site-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar" aria-controls="mainNavbar" aria-expanded="false" aria-label="Abrir menú">
+                <span class="navbar-toggler-icon site-toggler-icon"></span>
             </button>
-            <div class="collapse navbar-collapse" id="mainNavbar">
-                <ul class="navbar-nav ms-auto">
-                    <li class="nav-item"><a class="nav-link" href="../index.html">Inicio</a></li>
-                    <li class="nav-item"><a class="nav-link" href="Habitaciones.html">Habitaciones</a></li>
-                    <li class="nav-item"><a class="nav-link" href="Experiencias.html">Experiencias</a></li>
-                    <li class="nav-item"><a class="nav-link" href="Servicios.html">Servicios</a></li>
-                    <li class="nav-item"><a class="nav-link active" aria-current="page" href="Contactos.html">Contacto</a></li>
+            <div class="collapse navbar-collapse site-nav-collapse" id="mainNavbar">
+                <ul class="navbar-nav ms-auto site-nav-list">
+                    <li class="nav-item"><a class="nav-link site-nav-link" href="../index.html">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link site-nav-link" href="Habitaciones.html">Habitaciones</a></li>
+                    <li class="nav-item"><a class="nav-link site-nav-link" href="Experiencias.html">Experiencias</a></li>
+                    <li class="nav-item"><a class="nav-link site-nav-link" href="Servicios.html">Servicios</a></li>
+                    <li class="nav-item"><a class="nav-link active site-nav-link" aria-current="page" href="Contactos.html">Contacto</a></li>
                 </ul>
             </div>
         </nav>
     </header>
-    <main>
-        <section>
+    <main class="container page-content">
+        <section class="section-panel">
             <h2>Contactate con Hotel Malenia</h2>
             <p>
                 Queremos que tu experiencia en Pinamar sea inolvidable.
@@ -39,7 +39,7 @@
             <img src="../assets/img/Hotel Lobby Design Trends in Dubai_ First Impressions That Convert.jpg" alt="Recepción del Hotel Malenia">
         </section>
 
-        <section>
+        <section class="section-panel">
             <h2>Información de contacto</h2>
             <p><strong>Ubicación:</strong> Pinamar, Buenos Aires, Argentina.</p>
             <p><strong>Correo:</strong> <a href="mailto:info@hotelmalenia.com">info@hotelmalenia.com</a></p>
@@ -47,25 +47,25 @@
             <p><strong>Atención:</strong> Todos los días.</p>
         </section>
 
-        <section>
+        <section class="section-panel">
             <h2>Preguntas frecuentes</h2>
 
-            <article>
+            <article class="feature-card">
                 <h3>¿Cómo puedo reservar una habitación?</h3>
                 <p>Podés comunicarte con nosotros por teléfono o correo electrónico.</p>
             </article>
 
-            <article>
+            <article class="feature-card">
                 <h3>¿Dónde se encuentra el hotel?</h3>
                 <p>Hotel Malenia está ubicado en Pinamar, en la costa de Buenos Aires.</p>
             </article>
 
-            <article>
+            <article class="feature-card">
                 <h3>¿Puedo consultar por servicios especiales?</h3>
                 <p>Sí, podés enviarnos tu consulta mediante el formulario.</p>
             </article>
         </section>
-        <section>
+        <section class="section-panel">
             <h2>Antes de tu llegada</h2>
             <p>Para consultar disponibilidad, escribinos con las fechas que tenés en mente y la cantidad de huéspedes. Nuestro equipo te orientará para planificar tu estadía.</p>
         </section>
