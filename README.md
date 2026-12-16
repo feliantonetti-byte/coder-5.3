@@ -1,6 +1,6 @@
 # Hotel Malenia
 
-Sitio web del Hotel Malenia en Pinamar, desarrollado con HTML, Bootstrap 5 y Sass.
+Sitio web del Hotel Malenia en Pinamar, desarrollado con HTML, CSS y Bootstrap 5.
 
 ## Sitio publicado
 
